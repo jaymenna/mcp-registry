@@ -1,0 +1,16 @@
+name: undtec-vinanonymizer
+type: remote
+meta:
+  category: finance
+  tags:
+    - vin
+    - privacy
+    - insurance
+    - remote
+about:
+  title: VIN Anonymizer by Underwriters Technologies
+  description: Take the real serial numbers out of a VIN list, with a private key table to undo it. Free, no key.
+  icon: https://undtec.com/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://vinanonymizer.undtec.com/mcp
